@@ -1,0 +1,39 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "explorer",
+      "camelcase": "Explorer",
+      "title": "Explorer",
+      "scope": "source.explorer",
+      "file-types": [
+        "explorer"
+      ],
+      "injection-regex": "^explorer$",
+      "class-name": "TreeSitterExplorer"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "AGPLv3",
+    "description": "Syntax for the explorer view of unlazy.vim",
+    "authors": [
+      {
+        "name": "George Tsopanoglou",
+        "email": "gtsop+github@protonmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/gtsop/tree-sitter-explorer.git"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

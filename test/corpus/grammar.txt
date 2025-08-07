@@ -1,0 +1,21 @@
+=======
+Grammar
+=======
+
+⮞ closed-folder/
+⮟ open-folder1/
+  ⮟ open-folder2/
+      file.txt
+  .hidden-file.txt
+  file.txt
+
+---
+
+(source_file
+  (directory)
+  (directory)
+  (directory)
+  (file)
+  (file)
+  (file)
+)
