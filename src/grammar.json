@@ -9,7 +9,15 @@
         "members": [
           {
             "type": "SYMBOL",
+            "name": "directory_hidden"
+          },
+          {
+            "type": "SYMBOL",
             "name": "directory"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "file_hidden"
           },
           {
             "type": "SYMBOL",
@@ -18,9 +26,29 @@
         ]
       }
     },
+    "directory_hidden": {
+      "type": "PREC",
+      "value": 3,
+      "content": {
+        "type": "PATTERN",
+        "value": ".*\\..+\\/"
+      }
+    },
     "directory": {
-      "type": "PATTERN",
-      "value": ".+\\/"
+      "type": "PREC",
+      "value": 2,
+      "content": {
+        "type": "PATTERN",
+        "value": ".+\\/"
+      }
+    },
+    "file_hidden": {
+      "type": "PREC",
+      "value": 3,
+      "content": {
+        "type": "PATTERN",
+        "value": "\\..+"
+      }
     },
     "file": {
       "type": "PATTERN",

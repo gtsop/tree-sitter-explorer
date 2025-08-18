@@ -2,6 +2,7 @@
 Grammar
 =======
 
+⮞ .git/
 ⮞ closed-folder/
 ⮟ open-folder1/
   ⮟ open-folder2/
@@ -12,10 +13,11 @@ Grammar
 ---
 
 (source_file
+  (directory_hidden)
   (directory)
   (directory)
   (directory)
   (file)
-  (file)
+  (file_hidden)
   (file)
 )

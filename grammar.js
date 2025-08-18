@@ -11,14 +11,15 @@ module.exports = grammar({
   name: "explorer",
 
   rules: {
-    source_file: $ => repeat(
-      choice(
-        $.directory,
-        $.file
-      )
-    ),
+    source_file: ($) =>
+      repeat(choice($.directory_hidden, $.directory, $.file_hidden, $.file)),
 
-    directory: _ => /.+\//,
-    file: _ => /.+/
-  }
+    directory_hidden: (_) => prec(3, /.*\..+\//),
+
+    directory: (_) => prec(2, /.+\//),
+
+    file_hidden: (_) => prec(3, /\..+/),
+
+    file: (_) => /.+/,
+  },
 });
